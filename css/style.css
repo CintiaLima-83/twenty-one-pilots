@@ -1,0 +1,171 @@
+/* Paleta inspirada nos álbuns */
+:root {
+    --red: #E63946;
+    /* Blurryface */
+    --yellow: #FFD60A;
+    /* Trench */
+    --blue: #00A6FB;
+    /* Scaled and Icy */
+    --dark: #111;
+    /* fundo preto */
+    --light: #f5f5f5;
+    /* branco suave */
+}
+
+/* Corpo */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--dark);
+    color: var(--light);
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar */
+.navbar {
+    background-color: var(--dark);
+    border-bottom: 3px solid var(--red);
+}
+
+.navbar-brand {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    color: var(--yellow);
+}
+
+.navbar-brand:hover {
+    color: var(--blue);
+}
+
+.nav-link {
+    color: var(--light) !important;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.nav-link:hover {
+    color: var(--red) !important;
+}
+
+/* Hero Section */
+#home {
+    background-blend-mode: multiply;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+#home h1 {
+    font-family: 'Anton', sans-serif;
+    text-transform: uppercase;
+    color: var(--yellow);
+}
+
+#home p {
+    font-size: 1.2rem;
+    color: var(--light);
+}
+
+#home .btn {
+    background-color: var(--red);
+    border: none;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+#home .btn:hover {
+    background-color: var(--blue);
+    color: var(--dark);
+}
+
+/* Títulos das seções */
+h2 {
+    font-family: 'Anton', sans-serif;
+    text-transform: uppercase;
+    color: var(--yellow);
+    margin-bottom: 20px;
+}
+
+/* Cards de discografia */
+.card {
+    border: none;
+    background-color: var(--dark);
+    color: var(--light);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    border: 2px solid var(--red);
+}
+
+.card-title {
+    color: var(--blue);
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Tour */
+.list-group-item {
+    background-color: var(--dark);
+    color: var(--light);
+    border: 1px solid var(--yellow);
+}
+
+.btn-warning {
+    background-color: var(--yellow);
+    border: none;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.btn-warning:hover {
+    background-color: var(--red);
+    color: var(--light);
+}
+
+#galeria .carousel-item img {
+    width: 100%;
+    height: 400px;
+    /* altura fixa */
+    object-fit: cover;
+    /* corta mantendo proporção */
+}
+
+/* Ajusta o tamanho das imagens da galeria */
+#galeria .carousel-item img {
+  width: 80%;          /* largura relativa ao container (pode ser 100% para ocupar tudo) */
+  max-height: 500px;   /* altura máxima */
+  object-fit: cover;   /* mantém proporção e corta excesso */
+  margin: 0 auto;      /* centraliza horizontalmente */
+  border-radius: 10px; /* bordas arredondadas */
+}
+
+
+/* Contato */
+#contato label {
+    color: var(--yellow);
+    font-weight: bold;
+}
+
+#contato .btn {
+    background-color: var(--red);
+    border: none;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+#contato .btn:hover {
+    background-color: var(--blue);
+    color: var(--dark);
+}
+
+/* Footer */
+footer {
+    background-color: var(--dark);
+    border-top: 3px solid var(--yellow);
+}
+
+footer p {
+    margin: 0;
+    color: var(--light);
+}
